@@ -12,6 +12,14 @@
 > Formula: [Name], [specific result] for [peer company] in [timeframe] — worth a look?
 > Example: Maya, 31% fewer no-shows for Bright Dental in 60 days — worth a look?
 
+## Why it works
+
+Every slot earns its place: [Name] is the personal hook, [specific
+result] promises a measurable outcome instead of a vague benefit,
+[peer company] is social proof from the recipient's own world, and
+[timeframe] adds urgency. The example fills each slot with a
+concrete number and closes on the low-friction "worth a look?".
+
 ## Run it
 
 ```sh
@@ -19,8 +27,10 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-The program writes the entry above, exactly as shown, to `/output/entry.txt`
-(163 characters; gate limit 280).
+The program validates the entry against the bounty gate (formula
+line with all four slots plus an example line, 163 of 280
+characters), writes it exactly as shown to `/output/entry.txt`, then
+reads the file back and compares it byte for byte before exiting.
 
 ---
 
